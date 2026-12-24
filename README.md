@@ -31,7 +31,7 @@ JunkFileAssistant scans your drives, groups files into **software installations*
 
 ### Features
 
-- **Read-only by design** — there is no delete button and no delete code path. The only file it writes is its own local SQLite index.
+- **Read-only by design** — there is no delete button and no delete code path. It only writes its own local index/settings and a CSV file you explicitly export.
 - **Recognizes 14 toolchains** — Vitis/Xilinx, Keil/MDK, MATLAB, Anaconda/conda, JetBrains, Visual Studio, Quartus/ModelSim, STM32Cube, IAR, TI CCS, SEGGER, ESP-IDF, PlatformIO, Arduino.
 - **Recognizes projects** — `.git`, `.idea`, `CMakeLists.txt`, `package.json`, `pyproject.toml`, `*.uvprojx`, `*.xpr`, `*.sln`, `*.pro`, `pom.xml`, `build.gradle`, `Cargo.toml`, `go.mod`, `platformio.ini` and more.
 - **Explains every folder** — `build/`, `out/`, `target/`, `dist/`, `obj/`, `node_modules/`, `__pycache__/`, `.venv/`, `.Xil/`, `pkgs/`, `caches/` are marked *removable* with a reason; `src/`, `include/`, `docs/`, `tests/`, `.git/` are marked *keep*.
@@ -134,7 +134,7 @@ JunkFileAssistant 会扫描磁盘、建立本地索引，把文件归到**软件
 
 ### 功能
 
-- **只读设计** — 没有删除按钮，也没有删除代码路径；唯一写入的是自己的本地 SQLite 索引。
+- **只读设计** — 没有删除按钮，也没有删除代码路径；只会写入自己的本地索引/设置文件，以及你主动导出的 CSV。
 - **识别 14 种开发工具链** — Vitis/Xilinx、Keil/MDK、MATLAB、Anaconda/conda、JetBrains、Visual Studio、Quartus/ModelSim、STM32Cube、IAR、TI CCS、SEGGER、ESP-IDF、PlatformIO、Arduino。
 - **识别项目目录** — `.git`、`.idea`、`CMakeLists.txt`、`package.json`、`pyproject.toml`、`*.uvprojx`、`*.xpr`、`*.sln`、`*.pro`、`pom.xml`、`build.gradle`、`Cargo.toml`、`go.mod`、`platformio.ini` 等。
 - **每个子目录都有判定理由** — `build/`、`out/`、`target/`、`dist/`、`obj/`、`node_modules/`、`__pycache__/`、`.venv/`、`.Xil/`、`pkgs/`、`caches/` 标为可删；`src/`、`include/`、`docs/`、`tests/`、`.git/` 标为保留。
