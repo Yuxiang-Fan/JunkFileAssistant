@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Docs: English-first `README.md`, full Chinese translation in `README.zh-CN.md`, and an animated demo GIF.
+- Add `scripts/build_exe.ps1` to build the portable exe in an isolated virtual environment.
+
 ## v1.0.0 — 2026-12-24
 
 First public release.
