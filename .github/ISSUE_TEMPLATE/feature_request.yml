@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a new toolchain fingerprint, project marker, or removable folder rule
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should be recognized / improved?
+      description: Tool name, folder layout, or project marker that JunkFileAssistant currently misses or misclassifies.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example folder layout
+      description: An anonymized folder tree is perfect.
+      placeholder: |
+        D:\MyToolchain\
+          ├─ caches\      # safe to rebuild
+          └─ bin\         # installed program, keep
+  - type: checkboxes
+    id: read-only
+    attributes:
+      label: Scope check
+      options:
+        - label: This request keeps the app read-only (no delete / move / modify actions).
+          required: true

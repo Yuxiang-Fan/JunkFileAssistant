@@ -1,0 +1,27 @@
+# Local scan data and user settings (may contain personal paths)
+data/
+quarantine/
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Packaging
+build/
+dist/
+*.spec
+
+# Legacy prototype kept locally only
+_legacy_v1/
+
+# Editors / OS
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a crash, wrong classification, or a scan that missed something
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve JunkFileAssistant! Please do **not** paste personal paths or file names you don't want to share.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the window title and on the "关于" tab (e.g. v1.0.0)
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: How are you running it?
+      options:
+        - Portable exe from Releases
+        - From source (python main.py)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Scan D:
+        2. Expand group ...
+        3. See ...
+  - type: input
+    id: os
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
